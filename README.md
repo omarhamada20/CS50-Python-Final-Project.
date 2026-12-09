@@ -31,4 +31,3 @@ The application's structural design relies heavily on modularity and functional 
 ### Testing Methodology
 The test script isolates components by feeding them predictable dictionaries mimicking the structure of `wttr.in`. By separating logic from active internet access, `pytest` evaluates how the system handles hot climates, torrential rains, sub-zero winters, or broken edge cases immediately and reliably.
 
-# CS50-Python-Final-Project.
